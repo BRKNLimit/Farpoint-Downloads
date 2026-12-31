@@ -1,21 +1,30 @@
-MIT License
-
+Farpoint
 Copyright (c) 2026 BRKNLimit
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Alle Rechte vorbehalten. Private, nicht-kommerzielle Nutzung ist kostenlos.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Erlaubt:
+- Farpoint herunterladen und für den persönlichen Gebrauch ausführen.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Nicht erlaubt ohne vorherige schriftliche Zustimmung von BRKNLimit:
+- Weitergeben, veröffentlichen, verkaufen oder vermieten.
+- Verändern oder abgeleitete Werke erstellen und verbreiten.
+- Den Quellcode oder Teile davon weiterverwenden.
+
+Farpoint ist kostenlos und bleibt kostenlos.
+
+Diese Bedingungen gelten für Farpoints eigenen Code und eigene Inhalte.
+Die mitgelieferten Materialien Dritter behalten ihre eigenen Lizenzen und
+werden von diesen Bedingungen nicht eingeschränkt:
+- Karten-, Orts- und Geländedaten: StarOrg Lab und StarOrg Codex (MIT).
+- Schrift Barlow (SIL Open Font License 1.1).
+- Telemetrie-Schnittstelle in proto/: Star Citizen SDK, Cloud Imperium Games,
+  unter den Star Citizen Developer Terms. Diese Dateien richten sich allein
+  nach jenen Bedingungen; nichts hier schränkt deine Rechte daran ein.
+Die vollständigen Texte liegen im Ordner LICENSES.
+
+Star Citizen und seine Spieldaten gehören Cloud Imperium Games. Farpoint ist
+ein inoffizielles Fan-Projekt und wird von RSI/CIG weder unterstützt noch
+geprüft.
+
+FARPOINT WIRD OHNE JEDE GEWÄHR BEREITGESTELLT.
