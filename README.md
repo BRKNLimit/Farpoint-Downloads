@@ -1,22 +1,31 @@
 # Farpoint
 
-Karte der Planeten und Monde von Star Citizen (Stanton, Pyro und Nyx) mit deiner Position und Orten zum Teilen.
+Karte für Star Citizen (Stanton, Pyro und Nyx). Zeigt dir, wo du bist, und du kannst Orte speichern und an Freunde schicken.
 
-**[Farpoint für Windows herunterladen](https://github.com/BRKNLimit/Farpoint-Downloads/releases/latest)**: Lade dort `Farpoint-<Version>.exe` und starte sie.
-Zeigt Windows "Der Computer wurde durch Windows geschützt", klicke auf "Weitere Informationen" und "Trotzdem ausführen",
-denn Farpoint ist noch nicht signiert. Neue Versionen meldet Farpoint danach selbst.
+**[Hier runterladen](https://github.com/BRKNLimit/Farpoint-Downloads/releases/latest)** und die exe starten. Windows meckert beim
+ersten Mal, weil Farpoint nicht signiert ist: "Weitere Informationen", dann "Trotzdem ausführen". Updates meldet Farpoint danach
+selbst.
 
-Fragen und Fehler: Schreib `Bathtub_Barracuda` über [Spectrum](https://robertsspaceindustries.com/spectrum).
+Für die Position tippst du im Spielchat `/showlocation`, Farpoint liest die Koordinaten aus der Zwischenablage. Wenn du willst,
+zeigt es über die Telemetrie vom Spiel auch, wohin dein Schiff schaut. Deine Orte bleiben auf deinem PC, ins Internet geht
+Farpoint nur, um hier nach Updates zu schauen (kann man ausmachen).
 
----
+Fragen, Fehler, Ideen: Schreib mir auf [Spectrum](https://robertsspaceindustries.com/spectrum), `Bathtub_Barracuda`
 
-A map of the planets and moons in Star Citizen (Stanton, Pyro and Nyx) with your position and places you can share. The
-interface is in German for now.
+Hobbyprojekt, inoffiziell und kostenlos. Cloud Imperium Games und RSI haben damit nichts zu tun und unterstützen es auch nicht.
 
-**[Download Farpoint for Windows](https://github.com/BRKNLimit/Farpoint-Downloads/releases/latest)**: get `Farpoint-<version>.exe` and run it. If Windows
-warns you, click "More info" and "Run anyway", because Farpoint is not signed yet. Farpoint then tells you about new versions.
+## English
 
----
+A map for Star Citizen (Stanton, Pyro and Nyx). Shows you where you are, and you can save places and send them to friends. The app
+is German only for now.
 
-Inoffizielles Fan-Projekt, nicht von Roberts Space Industries oder Cloud Imperium Games unterstützt oder empfohlen.
-Unofficial fan project, neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
+**[Download it here](https://github.com/BRKNLimit/Farpoint-Downloads/releases/latest)** and run the exe. Windows will complain the
+first time because Farpoint isn't signed: "More info", then "Run anyway". After that Farpoint tells you about updates itself.
+
+For your position type `/showlocation` in the game chat, Farpoint reads the coordinates from the clipboard. If you want, it can also
+show where your ship is facing, using the game's telemetry. Your places stay on your PC, Farpoint only goes online to check for
+updates here (you can turn that off).
+
+Questions, bugs, ideas: message me on [Spectrum](https://robertsspaceindustries.com/spectrum), `Bathtub_Barracuda`
+
+Hobby project, unofficial and free. It has nothing to do with Cloud Imperium Games or RSI and they don't endorse or support it.
