@@ -10,7 +10,7 @@ Für die Position tippst du im Spielchat `/showlocation`, Farpoint liest die Koo
 zeigt es über die Telemetrie vom Spiel auch, wohin dein Schiff schaut. Deine Orte bleiben auf deinem PC, ins Internet geht
 Farpoint nur, um hier nach Updates zu schauen (kann man ausmachen).
 
-Fragen, Fehler, Ideen: Schreib mir auf [Spectrum](https://robertsspaceindustries.com/spectrum), `Bathtub_Barracuda`
+Fragen, Fehler, Ideen: Schreib mir auf [Spectrum](https://robertsspaceindustries.com/spectrum), `Bathtub_Barracuda` oder auf Discord
 
 Hobbyprojekt, inoffiziell und kostenlos. Cloud Imperium Games und RSI haben damit nichts zu tun und unterstützen es auch nicht.
 
@@ -26,6 +26,6 @@ For your position type `/showlocation` in the game chat, Farpoint reads the coor
 show where your ship is facing, using the game's telemetry. Your places stay on your PC, Farpoint only goes online to check for
 updates here (you can turn that off).
 
-Questions, bugs, ideas: message me on [Spectrum](https://robertsspaceindustries.com/spectrum), `Bathtub_Barracuda`
+Questions, bugs, ideas: message me on [Spectrum](https://robertsspaceindustries.com/spectrum), `Bathtub_Barracuda` or on discord
 
 Hobby project, unofficial and free. It has nothing to do with Cloud Imperium Games or RSI and they don't endorse or support it.
